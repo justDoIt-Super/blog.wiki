@@ -4,3 +4,4 @@
 empowerment的算法  
 **论文内容：**  
 1 环境  
+![environment](images/empowerment-figure1.png)
